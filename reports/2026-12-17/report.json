@@ -1,0 +1,205 @@
+{
+  "report_date": "2026/12/17",
+  "us_market_closed": false,
+  "sections": {
+    "us_market": [
+      {
+        "label": "S&P 500",
+        "value": "6,974.08",
+        "change_pts": "80.62",
+        "change_pct": "1.17%",
+        "dir": "up",
+        "source": "Yahoo Finance (AP)",
+        "source_url": "https://krmg.com/2026/12/16/how-major-us-stock-indexes-fared-wednesday-12-16-2026/",
+        "as_of": "2026-12-16T16:00:00-05:00",
+        "market_date": "2026-12-16",
+        "quote_kind": "daily_close"
+      },
+      {
+        "label": "NASDAQ",
+        "value": "23,448.50",
+        "change_pts": "342.07",
+        "change_pct": "1.48%",
+        "dir": "up",
+        "source": "Yahoo Finance (AP)",
+        "source_url": "https://krmg.com/2026/12/16/how-major-us-stock-indexes-fared-wednesday-12-16-2026/",
+        "as_of": "2026-12-16T16:00:00-05:00",
+        "market_date": "2026-12-16",
+        "quote_kind": "daily_close"
+      },
+      {
+        "label": "費半 SOX",
+        "value": "9,369.93",
+        "change_pts": "529.74",
+        "change_pct": "5.99%",
+        "dir": "up",
+        "source": "鉅亨網／Yahoo股市",
+        "source_url": "https://news.cnyes.com/news/id/6695090",
+        "as_of": "2026-12-16T16:00:00-05:00",
+        "market_date": "2026-12-16",
+        "quote_kind": "daily_close"
+      }
+    ],
+    "asia_market": [
+      {
+        "label": "日經 225",
+        "value": "58,033.11",
+        "change_pts": "165.10",
+        "change_pct": "0.28%",
+        "dir": "down",
+        "source": "共同通信／株探",
+        "source_url": "https://kabutan.jp/news/marketnews/?b=n202612161054",
+        "as_of": "2026-12-16T15:30:00+09:00",
+        "market_date": "2026-12-16",
+        "quote_kind": "daily_close"
+      },
+      {
+        "label": "台股加權",
+        "value": "36,866.52",
+        "change_pts": "764.46",
+        "change_pct": "2.12%",
+        "dir": "up",
+        "source": "Yahoo奇摩新聞（中央社）",
+        "source_url": "https://news.cts.com.tw/cna/money/202612/202612163112495.html",
+        "as_of": "2026-12-16T13:30:00+08:00",
+        "market_date": "2026-12-16",
+        "quote_kind": "daily_close"
+      },
+      {
+        "label": "台指期夜盤",
+        "value": "37,849",
+        "change_pts": "935",
+        "change_pct": "2.53%",
+        "dir": "up",
+        "source": "民視財經／三立新聞",
+        "source_url": "https://www.setn.com/news/1956982",
+        "as_of": "2026-12-17T05:00:00+08:00",
+        "market_date": "2026-12-17",
+        "quote_kind": "futures_night"
+      }
+    ],
+    "fx": [
+      {
+        "label": "USD / TWD",
+        "value": "33.09",
+        "change_pts": "0.04",
+        "change_pct": "0.11%",
+        "dir": "down",
+        "source": "Twelve Data",
+        "source_url": "https://api.twelvedata.com/quote?symbol=USD/TWD",
+        "as_of": "2026-12-16T23:32:00Z",
+        "market_date": "2026-12-16",
+        "fetched_at": "2026-12-16T23:32:35Z",
+        "quote_kind": "realtime"
+      },
+      {
+        "label": "USD / JPY",
+        "value": "162.2",
+        "change_pts": "0.1",
+        "change_pct": "0.06%",
+        "dir": "down",
+        "source": "Twelve Data",
+        "source_url": "https://api.twelvedata.com/quote?symbol=USD/JPY",
+        "as_of": "2026-12-16T23:32:00Z",
+        "market_date": "2026-12-16",
+        "fetched_at": "2026-12-16T23:32:35Z",
+        "quote_kind": "realtime"
+      },
+      {
+        "label": "USD / CNY",
+        "value": "6.71",
+        "change_pts": "0.0009",
+        "change_pct": "0.01%",
+        "dir": "down",
+        "source": "Twelve Data",
+        "source_url": "https://api.twelvedata.com/quote?symbol=USD/CNY",
+        "as_of": "2026-12-16T23:32:00Z",
+        "market_date": "2026-12-16",
+        "fetched_at": "2026-12-16T23:32:35Z",
+        "quote_kind": "realtime"
+      },
+      {
+        "label": "USD / EUR",
+        "value": "0.937",
+        "change_pts": "0.001",
+        "change_pct": "0.06%",
+        "dir": "down",
+        "source": "Twelve Data",
+        "source_url": "https://api.twelvedata.com/quote?symbol=USD/EUR",
+        "as_of": "2026-12-16T23:32:00Z",
+        "market_date": "2026-12-16",
+        "fetched_at": "2026-12-16T23:32:35Z",
+        "quote_kind": "realtime"
+      }
+    ],
+    "commodity_rate": [
+      {
+        "label": "WTI 原油",
+        "value": "$78.80",
+        "change_pts": "$2.72",
+        "change_pct": "3.58%",
+        "dir": "up",
+        "source": "Oil Price API",
+        "source_url": "https://api.oilpriceapi.com/v1/prices/latest?by_code=WTI_USD",
+        "as_of": "2026-12-16T23:31:14Z",
+        "market_date": "2026-12-16",
+        "fetched_at": "2026-12-16T23:32:35Z",
+        "quote_kind": "realtime"
+      },
+      {
+        "label": "Brent 原油",
+        "value": "$86.52",
+        "change_pts": "$3.16",
+        "change_pct": "3.79%",
+        "dir": "up",
+        "source": "Oil Price API",
+        "source_url": "https://api.oilpriceapi.com/v1/prices/latest?by_code=BRENT_CRUDE_USD",
+        "as_of": "2026-12-16T23:21:26Z",
+        "market_date": "2026-12-16",
+        "fetched_at": "2026-12-16T23:32:35Z",
+        "quote_kind": "realtime"
+      },
+      {
+        "label": "黃金",
+        "value": "$3,658.88",
+        "change_pts": "",
+        "change_pct": "1.2%",
+        "dir": "down",
+        "source": "Yahoo奇摩新聞（中央社）",
+        "source_url": "https://news.pchome.com.tw/finance/cna_business/20261217/index-17974602588897322003.html",
+        "as_of": "2026-12-16T16:39:00-05:00",
+        "market_date": "2026-12-16",
+        "quote_kind": "daily_close"
+      },
+      {
+        "label": "白銀",
+        "value": "$42.40",
+        "change_pts": "",
+        "change_pct": "0.96%",
+        "dir": "down",
+        "source": "Yahoo奇摩新聞（中央社）",
+        "source_url": "https://news.pchome.com.tw/finance/cna_business/20261217/index-17974602588897322003.html",
+        "as_of": "2026-12-16T16:39:00-05:00",
+        "market_date": "2026-12-16",
+        "quote_kind": "daily_close"
+      },
+      {
+        "label": "美 10Y 公債",
+        "value": "4.90%",
+        "change_pts": "0.06%",
+        "change_pct": "",
+        "dir": "up",
+        "source": "CNBC（經MoneyDJ/匯通財經）",
+        "source_url": "https://news.fx678.com/202612162355178810.shtml",
+        "as_of": "2026-12-16T17:00:00-05:00",
+        "market_date": "2026-12-16",
+        "quote_kind": "daily_yield"
+      }
+    ]
+  },
+  "highlights": "美光獲蘋果85億美元記憶體訂單，AI晶片股反彈，費半大漲近6%、台積電ADR漲逾5%，台指期夜盤漲935點；美10年債殖利率升至4.9%附近，市場持續留意Fed後續升息動向。",
+  "business_angle": "「美債殖利率仍在4.9%附近的高檔，年底前不妨和客戶一起檢視：資產配置裡固定收益扮演什麼角色，美元利變型保單在長期規劃中又放在哪個位置？」",
+  "caring_note": "下週二就是冬至，早晚溫差大記得添衣保暖，也找個時間陪家人吃碗熱湯圓，暖胃更暖心。",
+  "source_note": "資料來源：Yahoo Finance(AP)／Yahoo奇摩新聞／鉅亨網／株探／民視・三立／CNBC／Twelve Data／Oil Price API・美股為 2026/12/16 收盤、台指期夜盤 12/17 05:00 收盤",
+  "omitted": []
+}
