@@ -91,20 +91,25 @@ for ci, col in enumerate(cols):
         d.text((x+62,y+30), title.split(" /")[0] if len(title)<6 else title[:2], font=f(26,True), fill=accent)
         d.text((x+132,y+26), title, font=f(37,True), fill=NAVY)
         yy = y+88
-        maxtw = max(d.textlength(r[2], font=f(31,True)) for r in rows)
-        vx = min(x+col_w-190, x+col_w-24-maxtw-24-16)
+        # 自動縮字：徽章與數值字級逐步縮小，直到每列標題/數值/徽章間距都 >= 16px
+        pf, vf = 31, 34
+        while True:
+            maxtw = max(d.textlength(r[2], font=f(pf,True)) for r in rows)
+            vx = min(x+col_w-190, x+col_w-24-maxtw-24-16)
+            ok = all(x+24+d.textlength(r[0], font=f(30))+16 <= vx-d.textlength(r[1], font=f(vf,True)) for r in rows)
+            if ok or vf <= 24: break
+            vf -= 1; pf = max(24, pf-1)
         for i,(label,val,arrow,dirn) in enumerate(rows):
             if i: d.line([(x+28,yy-9),(x+col_w-28,yy-9)], fill=LINE, width=2)
             colr = RED if dirn=="up" else GREEN if dirn=="down" else SUB
             d.text((x+24,yy+2), label, font=f(30), fill=SUB)
-            tw = d.textlength(arrow, font=f(31,True))
+            tw = d.textlength(arrow, font=f(pf,True))
             px2 = x+col_w-24; px1 = px2-tw-24
-            d.text((vx,yy), val, font=f(34,True), fill=INK, anchor="ra")
+            d.text((vx,yy), val, font=f(vf,True), fill=INK, anchor="ra")
             d.rounded_rectangle([px1,yy-3,px2,yy+42], radius=22, fill=tuple(int(colr[i]*0.10+255*0.90) for i in range(3)))
-            d.text(((px1+px2)/2,yy+2), arrow, font=f(31,True), fill=colr, anchor="ma")
+            d.text(((px1+px2)/2,yy+2+(31-pf)//2), arrow, font=f(pf,True), fill=colr, anchor="ma")
             # overlap check
-            lw = d.textlength(label, font=f(30)); vw = d.textlength(val, font=f(34,True))
-            print(label, int(vx-vw-(x+24+lw)))
+            lw = d.textlength(label, font=f(30)); vw = d.textlength(val, font=f(vf,True))
             if x+24+lw+16 > vx-vw:
                 print("OVERLAP:", label, val, arrow)
             yy += 60
