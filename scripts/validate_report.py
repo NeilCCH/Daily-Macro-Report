@@ -82,9 +82,17 @@ def _tw_holiday(d: date) -> bool:
         return False
 
 
+# NYSE full-day closures: the last US session is then the prior trading day.
+_US_HOLIDAYS = {date(2026, 1, 1), date(2026, 1, 19), date(2026, 2, 16), date(2026, 4, 3),
+                date(2026, 5, 25), date(2026, 6, 19), date(2026, 7, 3), date(2026, 9, 7),
+                date(2026, 11, 26), date(2026, 12, 25), date(2027, 1, 1)}
+
+
 def expected_market_dates(section: str, kind: str | None, report_day: date) -> set[date]:
     prev = qf.prev_weekday(report_day)
     if section == "us_market":
+        while prev in _US_HOLIDAYS:
+            prev = qf.prev_weekday(prev)
         return {prev}
     out = {report_day, prev}
     if section == "asia_market":
