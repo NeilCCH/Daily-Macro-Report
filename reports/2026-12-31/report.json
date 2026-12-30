@@ -1,0 +1,199 @@
+{
+  "report_date": "2026/12/31",
+  "us_market_closed": false,
+  "sections": {
+    "us_market": [
+      {
+        "label": "S&P 500",
+        "value": "7,331.44",
+        "change_pts": "61.96",
+        "change_pct": "0.84%",
+        "dir": "down",
+        "source": "時事新聞／金十數據",
+        "source_url": "https://shishixinwen.news/news/jin10/20261231050923299800",
+        "as_of": "2026-12-30T16:00:00-05:00",
+        "market_date": "2026-12-30",
+        "quote_kind": "daily_close"
+      },
+      {
+        "label": "NASDAQ",
+        "value": "24,729.82",
+        "change_pts": "206.51",
+        "change_pct": "0.83%",
+        "dir": "down",
+        "source": "時事新聞／金十數據",
+        "source_url": "https://shishixinwen.news/news/jin10/20261231050923299800",
+        "as_of": "2026-12-30T16:00:00-05:00",
+        "market_date": "2026-12-30",
+        "quote_kind": "daily_close"
+      },
+      {
+        "label": "費半 SOX",
+        "value": "9,491.35",
+        "change_pts": "143.45",
+        "change_pct": "1.49%",
+        "dir": "down",
+        "source": "壹蘋新聞網",
+        "source_url": "https://news.nextapple.com/finance/20261231/F0F5ACFC27FE779FF4321BC3D33BA2B8",
+        "as_of": "2026-12-30T16:00:00-05:00",
+        "market_date": "2026-12-30",
+        "quote_kind": "daily_close"
+      }
+    ],
+    "asia_market": [
+      {
+        "label": "日經 225",
+        "value": "61,060.46",
+        "change_pts": "304.65",
+        "change_pct": "0.50%",
+        "dir": "up",
+        "source": "ライブドアニュース／tousi.com",
+        "source_url": "https://tousi.com/news-analysis-20261230-pm/",
+        "as_of": "2026-12-30T15:30:00+09:00",
+        "market_date": "2026-12-30",
+        "quote_kind": "daily_close"
+      },
+      {
+        "label": "台股加權",
+        "value": "39,075.91",
+        "change_pts": "301.47",
+        "change_pct": "0.78%",
+        "dir": "up",
+        "source": "壹蘋新聞網／知新聞",
+        "source_url": "https://www.knews.com.tw/news/5EDE1D9C4017669BC3D1C454597FAFB8",
+        "as_of": "2026-12-30T13:30:00+08:00",
+        "market_date": "2026-12-30",
+        "quote_kind": "daily_close"
+      },
+      {
+        "label": "台指期夜盤",
+        "value": "38,470",
+        "change_pts": "720",
+        "change_pct": "1.84%",
+        "dir": "down",
+        "source": "民視財經／聯合新聞網",
+        "source_url": "https://finance.ftvnews.com.tw/news/detail/2026C31W0087",
+        "as_of": "2026-12-31T05:00:00+08:00",
+        "market_date": "2026-12-31",
+        "quote_kind": "futures_night"
+      }
+    ],
+    "fx": [
+      {
+        "label": "USD / TWD",
+        "value": "33.09",
+        "change_pts": "0.02",
+        "change_pct": "0.05%",
+        "dir": "up",
+        "source": "Twelve Data",
+        "source_url": "https://api.twelvedata.com/quote?symbol=USD/TWD",
+        "as_of": "2026-12-30T23:32:00Z",
+        "market_date": "2026-12-30",
+        "fetched_at": "2026-12-30T23:32:11Z",
+        "quote_kind": "realtime"
+      },
+      {
+        "label": "USD / JPY",
+        "value": "162.4",
+        "change_pts": "0.00",
+        "change_pct": "",
+        "dir": "flat",
+        "source": "Twelve Data",
+        "source_url": "https://api.twelvedata.com/quote?symbol=USD/JPY",
+        "as_of": "2026-12-30T23:32:00Z",
+        "market_date": "2026-12-30",
+        "fetched_at": "2026-12-30T23:32:11Z",
+        "quote_kind": "realtime"
+      },
+      {
+        "label": "USD / CNY",
+        "value": "6.66",
+        "change_pts": "0.0022",
+        "change_pct": "0.03%",
+        "dir": "up",
+        "source": "Twelve Data",
+        "source_url": "https://api.twelvedata.com/quote?symbol=USD/CNY",
+        "as_of": "2026-12-30T23:32:00Z",
+        "market_date": "2026-12-30",
+        "fetched_at": "2026-12-30T23:32:11Z",
+        "quote_kind": "realtime"
+      },
+      {
+        "label": "USD / EUR",
+        "value": "0.944",
+        "change_pts": "0.0001",
+        "change_pct": "0.01%",
+        "dir": "down",
+        "source": "Twelve Data",
+        "source_url": "https://api.twelvedata.com/quote?symbol=USD/EUR",
+        "as_of": "2026-12-30T23:32:00Z",
+        "market_date": "2026-12-30",
+        "fetched_at": "2026-12-30T23:32:11Z",
+        "quote_kind": "realtime"
+      }
+    ],
+    "commodity_rate": [
+      {
+        "label": "WTI 原油",
+        "value": "$77.42",
+        "change_pts": "$1.27",
+        "change_pct": "1.61%",
+        "dir": "down",
+        "source": "Oil Price API",
+        "source_url": "https://api.oilpriceapi.com/v1/prices/latest?by_code=WTI_USD",
+        "as_of": "2026-12-30T23:31:25Z",
+        "market_date": "2026-12-30",
+        "fetched_at": "2026-12-30T23:32:11Z",
+        "quote_kind": "realtime"
+      },
+      {
+        "label": "Brent 原油",
+        "value": "$85.56",
+        "change_pts": "$1.57",
+        "change_pct": "1.80%",
+        "dir": "down",
+        "source": "Oil Price API",
+        "source_url": "https://api.oilpriceapi.com/v1/prices/latest?by_code=BRENT_CRUDE_USD",
+        "as_of": "2026-12-30T23:31:24Z",
+        "market_date": "2026-12-30",
+        "fetched_at": "2026-12-30T23:32:11Z",
+        "quote_kind": "realtime"
+      },
+      {
+        "label": "黃金",
+        "value": "$3,522.0",
+        "change_pts": "$0.9",
+        "change_pct": "0.03%",
+        "dir": "up",
+        "source": "Twelve Data",
+        "source_url": "https://api.twelvedata.com/quote?symbol=XAU/USD",
+        "as_of": "2026-12-30T23:32:00Z",
+        "market_date": "2026-12-30",
+        "fetched_at": "2026-12-30T23:32:11Z",
+        "quote_kind": "realtime"
+      },
+      {
+        "label": "美 10Y 公債",
+        "value": "5.06%",
+        "change_pts": "0.01%",
+        "change_pct": "",
+        "dir": "down",
+        "source": "觀點網",
+        "source_url": "https://www.guandian.hk/article/20261231/10110286.html",
+        "as_of": "2026-12-30T16:00:00-05:00",
+        "market_date": "2026-12-30",
+        "quote_kind": "daily_yield"
+      }
+    ]
+  },
+  "omitted": [
+    {
+      "label": "白銀",
+      "reason": "兩次搜尋僅見盤中報價，查無可靠 12/30 收盤"
+    }
+  ],
+  "highlights": "Fed 12 月會議紀要釋出鷹派訊號、市場預期 1 月可能再升息，美股連 3 黑、道瓊失守 5 萬點；台指期夜盤重挫 720 點，今日台股封關。",
+  "business_angle": "「美債殖利率仍在 5% 附近，利率環境維持高檔，年底正好一起檢視：您的資產配置裡，固定收益與美元保單的長期角色是否合適？」",
+  "caring_note": "今晚就是跨年夜，感謝夥伴們這一年的努力，願大家迎接 2027 平安喜樂、與家人共度美好時光。",
+  "source_note": "資料來源：Twelve Data / Oil Price API / 金十數據 / 壹蘋 / 民視 / 聯合 / 觀點網 / tousi.com・美股為 2026/12/30 最近交易日"
+}
