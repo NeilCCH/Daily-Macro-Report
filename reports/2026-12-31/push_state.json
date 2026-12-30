@@ -1,0 +1,20 @@
+{
+  "image_url": "https://raw.githubusercontent.com/NeilCCH/Daily-Macro-Report/0bf7376c418dba40f001bf0fb6406e99edb58035/reports/2026-12-31/card.png",
+  "payload_hash": "131843d3257e912b",
+  "preview_url": "https://raw.githubusercontent.com/NeilCCH/Daily-Macro-Report/0bf7376c418dba40f001bf0fb6406e99edb58035/reports/2026-12-31/card_preview.png",
+  "report_date": "2026-12-31",
+  "targets": {
+    "57ed86dfb807": {
+      "accepted_at": "2026-12-30T23:32:49Z",
+      "attempts": 1,
+      "first_attempt_at": "2026-12-30T23:32:48Z",
+      "last_error_class": "",
+      "last_http_status": 200,
+      "name": "南區 單位主管群組",
+      "payload_hash": "131843d3257e912b",
+      "request_id": "afe30fcc-6eb5-4ed6-b848-4592c15260a2",
+      "retry_key": "268f1167-74c8-5f01-85b8-66459cacaee4",
+      "status": "accepted"
+    }
+  }
+}
